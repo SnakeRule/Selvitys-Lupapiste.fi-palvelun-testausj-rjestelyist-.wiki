@@ -31,7 +31,9 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla
 
 ### tarkemmin lein automaatiotyökalusta
 
-Lein automaatiotyökalua käytetään lupapiste palvelun testien suorittamiseen. Jokaiselle testiryhmälle on määritetty oma nimiavaruus, esim midje ja integration. lein midje komento etsii projektin kaikki midje nimiavaruuteen kuuluvat testit ja suorittaa ne automaattisesti. Lein konfiguroidaan project.clj tiedostolla joka sijoitetaan projektin root -kansioon. project.clj tiedostosto löytyy lupapisteessä osoitteesta https://github.com/lupapiste/lupapiste/blob/develop/project.clj. Tiedostosta löytyy määrittelyt eri testinimiavaruuksille.
+Lein automaatiotyökalua käytetään lupapiste palvelun testien suorittamiseen. Jokaiselle testiryhmälle on määritetty oma nimiavaruus, esim midje ja integration. lein midje komento etsii projektin kaikki midje nimiavaruuteen kuuluvat testit ja suorittaa ne automaattisesti. Lein konfiguroidaan project.clj tiedostolla joka sijoitetaan projektin root -kansioon. project.clj tiedostosto löytyy lupapisteessä osoitteesta https://github.com/lupapiste/lupapiste/blob/develop/project.clj. Tiedostosta löytyy määrittelyt eri testinimiavaruuksille.  
+
+Myös lein työkalulle löytyy omat github sivut osoitteessa https://github.com/technomancy/leiningen
 
 ## Automatisoidut selaintestit
 
@@ -97,4 +99,8 @@ Testin aluksi rakennetaa satunnainen sähköpostiosoite jota käytetään rekist
 * ${email}, eli aiemmin luotu satunnainen sähköpostiosoite
 * vetuma69
 
-Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktivointisähköpostin osoitteeseen siirtymistä. Seuraavaksi rekisteröidään toinen käyttäjä joka vaihtaa kieleksensä ruotsin ja tarkistetaan että aktivointisähköposti johtaa ruotsinkieliselle sivulle.
+Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktivointisähköpostin osoitteeseen siirtymistä. Seuraavaksi rekisteröidään toinen käyttäjä joka vaihtaa kieleksensä ruotsin ja tarkistetaan että aktivointisähköposti johtaa ruotsinkieliselle sivulle.  
+
+## Mitä parantaisin lupapisteen testausjärjestelyissä
+
+Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan. Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan
