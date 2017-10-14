@@ -24,7 +24,7 @@ Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista s
 
 ## Testausympäristöt
 
-Lupapiste.fi github -dokumentaatiossa määritetään että testauksen toimivuuden kannalta palvelimen on oltava käynnissä oletusportissä 8000 ja siitä on oltava yhteys MML:n rajapintoihin. Selaintestit suoritetaan palvelinta vasten joka toimii osoitteessa http://localhost:8000/
+Lupapiste.fi github -dokumentaatiossa määritetään että testauksen toimivuuden kannalta palvelimen on oltava käynnissä oletusportissä 8000 ja siitä on oltava yhteys MML:n rajapintoihin. Selaintestit suoritetaan palvelinta vasten joka toimii osoitteessa http://localhost:8000/. Testit suoritetaan aina paikallisilla palvelimilla sijaitsevilla toteutuksella.
 
 Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla. Lein on työkalu jolla voidaan automatisoida clojure projekteja. Esimerkiksi koko lupapiste palvelu voidaan käynnistää yksinkertaisella _lein run_ komennolla. Näitä komentoja voidaan käyttää siis myös testauksen automatisointiin
 
@@ -49,7 +49,9 @@ Lupapiste sivusto on rakennettu käyttäen clojure ohjelmointikieltä. En ole ai
 
 Lein automaatiotyökalua käytetään lupapiste palvelun testien suorittamiseen. Jokaiselle testiryhmälle on määritetty oma nimiavaruus, esim midje ja integration. lein midje komento etsii projektin kaikki midje nimiavaruuteen kuuluvat testit ja suorittaa ne automaattisesti. Lein konfiguroidaan project.clj tiedostolla joka sijoitetaan projektin root -kansioon. project.clj tiedostosto löytyy lupapisteessä osoitteesta https://github.com/lupapiste/lupapiste/blob/develop/project.clj. Tiedostosta löytyy määrittelyt eri testinimiavaruuksille.  
 
-Myös lein työkalulle löytyy omat github sivut osoitteessa https://github.com/technomancy/leiningen
+Myös lein työkalulle löytyy omat github sivut osoitteessa https://github.com/technomancy/leiningen  
+
+Dokumentaatio ei kerro kuinka usein testit ajetaan, mutta oletan että testausautomaatio ajetaa aina uusien featureiden lisäyksen sekä muiden päivitysten yhteydessä.
 
 ## Automatisoidut selaintestit
 
