@@ -1,5 +1,7 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
+Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty.
+
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
 https://www.lupapiste.fi/ on omien kokemuksieni pohjalta testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
