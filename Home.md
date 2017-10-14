@@ -43,7 +43,7 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla
 
 Clojure on Java-virtuaalikoneen päälle toteutettu funktionaalinen ohjelmointikieli joka julkaistiin vuonna 2007.  
 
-Lupapiste sivusto on rakennettu käyttäen clojure ohjelmointikieltä. En ole aiemmin törmännyt tähän kieleen, mutta sivuston testauksen kannalta se on erittäin tärkeä, sillä kaikki yksikkötestaukset on toteutettu clojuren test kirjastolla. Test kirjaston toteutus vaikuttaa ensi silmäyksellä jonkin verran olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta.
+Lupapiste sivusto on rakennettu käyttäen clojure ohjelmointikieltä. En ole aiemmin törmännyt tähän kieleen, mutta sivuston testauksen kannalta se on erittäin tärkeä, sillä kaikki yksikkötestaukset on toteutettu clojuren test kirjastolla. Test kirjaston toteutus vaikuttaa ensi silmäyksellä jonkin verran olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta. Yleisesti ottaen testaus suorittaa määritellyt toiminnot ja lopuksi palauttaa merkkijonon joka ilmoittaa testin tuloksen.
 
 ### Tarkemmin lein automaatiotyökalusta
 
