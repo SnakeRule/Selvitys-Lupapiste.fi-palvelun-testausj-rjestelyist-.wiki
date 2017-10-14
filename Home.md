@@ -146,7 +146,7 @@ robot             | Selainpään end-to-end-testi
 
 Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj kuvaa selkeästi että kyseessä on api-rajapintaa testaaava integraatiotesti. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta.  
 
-Robot framework -testauksien dokumentaatio on toteutettu hienosti ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella. Mielestäni robot framework on parhaiten dokumentoitu osa tämän järjestelmän testauksesta. 
+Robot framework -testauksien dokumentaatio on toteutettu hienosti ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kuvittelisin että kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella. Mielestäni robot framework on parhaiten dokumentoitu osa tämän järjestelmän testauksesta. 
 
 
 ### Huonoa
@@ -159,9 +159,9 @@ Security testing yms. testitapaukset ei ole millään lailla kategorioitu. Jos t
 
 Performance ja scalability testing puuttuu kokonaan. Olisi hienoa nähdä testitapauksia jolla on määritelty kestääkö palvelu vaaditun kuorman ja skaalautuuko se oikein. Uskon vahvasti että tällaisia testejä on tehty, niitä ei vain jostakin syystä ole lähdekoodissa nähtävillä. Olisiko testaus mahdollisesti jollakin tavalla ulkoistettu josta johtuen testejä ei ole lähdekoodissa olemassa?  
 
-Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia.
+Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia. Yleisesti ottaen olisi hienoa jos testitapauksia jaoteltaisiin vieläkin paremmin kansioihin josta ne löytäisi helpommin. Robot testeissä tämä on toteutettu huomattavasti paremmin.
 
-Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin täysin riittämätön.
+Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin hieman heikko. Ymmärrän kuitenkin ettei yritys voi kaikkia toimintatapojaan jakaa julkisesti.
 
 ## Yhteenveto
 
@@ -170,3 +170,5 @@ Ensivaikutelma lupapiste.fi sivustosta oli erittäin positiivinen. Kuitenkin lä
 Jos nyt kloonaisin lupapisteen repositorion ja yrittäisin pystyttää ympäristön omalla palvelimelleni, luulen että jonkin ajan tuskailun jälkeen se voisi onnistua. Testauksessa jäisin kuitenkin osittain omilleni. Testitapaukset ovat osittain valmiina, mutta mielestäni niitäkin voisi olla joillakin osa-alueilla lisää. Joutuisin itse päättämään vikatietokantani ja hyväksyntätestit.  
 
 Omaa ymmärrystäni testitapauksista olisi helpottanut huomattavasti aiempi tuntemus clojure ohjelmointikielestä ja sen test kirjastosta, jolla kaikki testit oli kirjoitettu. Robot framework testit taas olivat mielestäni ymmärrettäviä johtuen osittain siitä että aiempaa kokemusta robot frameworkista löytyi. Robot testiympäristöön oli muutenkin huomattavasti helpompi päästä kiinni johtuen siitä että se oli **ainoa** testaustyökalu josta löytyi minkäänlaista dokumentaatiota lähdekoodista.
+
+Valituksistani huolimatta vaikuttaisi kuitenkin silti että sivusto on testattu riittävän hyvin, sillä se toimii moitteettomasti.
