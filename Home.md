@@ -23,6 +23,15 @@ Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikat
 
 Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
 
+## Palvelinpään integraatiotestit
+
+Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat.  
+
+Esimerkkinä mongo_tiest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
+
+Integraatiotestauksen testit löytyvät github repositorion itest -kansiosta osoitteessa
+https://github.com/lupapiste/lupapiste/tree/develop/itest
+
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
 * stest	Palvelinpään systeemitestit
