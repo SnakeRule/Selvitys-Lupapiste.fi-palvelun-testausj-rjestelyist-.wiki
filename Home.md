@@ -6,7 +6,11 @@ Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupap
 
 Lupapiste.fi sivuston github dokumentaatio vaikuttaa lupaavalta, mutta on testauksen osalta on valitettavan vajavainen.  
 
-developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi ainoa testausdokumentti on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota. 
+developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä tarvittavien testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi **ainoa** testaukseen liittyvä dokumentaatio on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota.  
+
+Myös vikatietokantaa ei ole mainittu missään dokumentaatiossa. On hyvin todennäköistä että vikatietokantana on käytetty Jira -palvelua, sillä eräältä trello boardilta löytyi mainintoja Lupapiste -Jirasta. Kyseinen trello board löytyy tästä osoitteesta https://trello.com/b/JuhdDMcX/n4s-visu.  
+
+Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista siihen kuuluvista osista.
 
 ## Testausympäristöt
 
