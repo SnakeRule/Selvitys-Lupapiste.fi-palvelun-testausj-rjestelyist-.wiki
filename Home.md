@@ -2,7 +2,7 @@
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
-https://www.lupapiste.fi/ on omien kokemuksieni mielestä testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
+https://www.lupapiste.fi/ on omien kokemuksieni pohjalta testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
 
 Epäselväksi yleissilmäykseltä jää backend ja security testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin?  
 
