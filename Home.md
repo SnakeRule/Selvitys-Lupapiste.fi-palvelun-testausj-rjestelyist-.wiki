@@ -2,7 +2,9 @@
 
 ## Johdanto
 
-Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. Lupapiste on rakennetun ympäristön sähköinen asiointipalvelu. En ole aiemmin perehtynyt kyseisen sivun lähdekoodiin enkä suuremman sivuston testausjärjestelyihin tällä tavalla. Aikaisemmassa harjoitustehtävässä olen suunnitellut omia robot framework -testejä kyseiselle sivulla ja silloin sivu toimi moitteettomasti. On mielenkiintoista nähdä millaisia erilaisia testejä koko sivuston kokonaisuus vaatii
+Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. Lupapiste on rakennetun ympäristön sähköinen asiointipalvelu.  
+
+En ole aiemmin perehtynyt kyseisen sivun lähdekoodiin enkä suuremman sivuston testausjärjestelyihin tällä tavalla. Aikaisemmassa harjoitustehtävässä olen suunnitellut omia robot framework -testejä kyseiselle sivulla ja silloin sivu toimi moitteettomasti. On mielenkiintoista nähdä millaisia erilaisia testejä koko sivuston kokonaisuus vaatii.
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
@@ -129,7 +131,7 @@ Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktiv
 
 ## Hyvää ja huonoa lupapisteen testausjärjestelyissä
 
-Nyt kun yleinen katselmointi lupapisteen testausjärjestelyihin on luotu, olisi hyvä pohtia mikä järjestelyissä toimii ja mikä ei.
+Nyt kun yleinen katselmointi lupapisteen testausjärjestelyihin on luotu, on hyvä pohtia mikä järjestelyissä toimii ja mikä ei.
 
 ### Hyvää
 
@@ -159,7 +161,9 @@ Security testing yms. testitapaukset ei ole millään lailla kategorioitu. Jos t
 
 Performance ja scalability testing puuttuu kokonaan. Olisi hienoa nähdä testitapauksia jolla on määritelty kestääkö palvelu vaaditun kuorman ja skaalautuuko se oikein. Uskon vahvasti että tällaisia testejä on tehty, niitä ei vain jostakin syystä ole lähdekoodissa nähtävillä. Olisiko testaus mahdollisesti jollakin tavalla ulkoistettu josta johtuen testejä ei ole lähdekoodissa olemassa?  
 
-Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia. Yleisesti ottaen olisi hienoa jos testitapauksia jaoteltaisiin vieläkin paremmin kansioihin josta ne löytäisi helpommin. Robot testeissä tämä on toteutettu huomattavasti paremmin.
+Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia.   
+
+Yleisesti ottaen olisi hienoa jos testitapauksia jaoteltaisiin vieläkin paremmin kansioihin josta ne löytäisi helpommin. On vaikea päätellä pelkän tiedostonimen perusteella onko testi tarkoitettu skaalauksen, suorituskyvyn vai mahdollisesti jonkin muun testaukseen. Robot testeissä tämä on toteutettu huomattavasti paremmin. Kaikki testit oli jaettu omiin yläkansioihinsa aiheen perusteella.
 
 Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin hieman heikko. Ymmärrän kuitenkin ettei yritys voi kaikkia toimintatapojaan jakaa julkisesti.
 
