@@ -1,6 +1,6 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
-## Onko lupapiste.fi sivusto testattu hyvin?
+## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
 https://www.lupapiste.fi/ on omien kokemuksieni mielestä testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
 
