@@ -136,7 +136,7 @@ stest             | Palvelinpään systeemitestit
 test-utils        | Palvelinpään testien jaettu koodi
 robot             | Selainpään end-to-end-testi
 
-Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta
+Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj kuvaa selkeästi että kyseessä on api-rajapintaa testaaava integraatiotesti. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta
 
 ### Huonoa
 
