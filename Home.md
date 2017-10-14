@@ -39,7 +39,13 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla
 * _local.sh / local.bat_ ajaa Robot Frameworkilla paikalliset testit
 * _local-integration.sh / local-integration.bat_ ajaa frontent integraatiotestejä, joissa käytetään ulkoisia palveluita
 
-### tarkemmin lein automaatiotyökalusta
+### Clojure ohjelmointikieli
+
+Clojure on Java-virtuaalikoneen päälle toteutettu funktionaalinen ohjelmointikieli joka julkaistiin vuonna 2007.  
+
+Lupapiste sivusto on rakennettu käyttäen clojure ohjelmointikieltä. En ole aiemmin törmännyt tähän kieleen, mutta sivuston testauksen kannalta se on erittäin tärkeä, sillä kaikki yksikkötestaukset on toteutettu clojuren test kirjastolla. Test kirjaston toteutus vaikuttaa ensi silmäyksellä jonkin verran olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta.
+
+### Tarkemmin lein automaatiotyökalusta
 
 Lein automaatiotyökalua käytetään lupapiste palvelun testien suorittamiseen. Jokaiselle testiryhmälle on määritetty oma nimiavaruus, esim midje ja integration. lein midje komento etsii projektin kaikki midje nimiavaruuteen kuuluvat testit ja suorittaa ne automaattisesti. Lein konfiguroidaan project.clj tiedostolla joka sijoitetaan projektin root -kansioon. project.clj tiedostosto löytyy lupapisteessä osoitteesta https://github.com/lupapiste/lupapiste/blob/develop/project.clj. Tiedostosta löytyy määrittelyt eri testinimiavaruuksille.  
 
@@ -65,8 +71,8 @@ Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löy
 
 Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
 
-Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Kieli ei ole minulle ennaltaan tuttu. Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Arviolta testejä on noin  Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Useampi testi käsittelee erilaisten api -rajapintojen toimivuutta. Myös autentikaatio, tietokannat ja tietoturva esiintyvät useasti testien aiheina.  
-Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikatilanteesta. Koodi vaikuttaa siis olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta
+Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Arviolta testejä on noin  Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Useampi testi käsittelee erilaisten api -rajapintojen toimivuutta. Myös autentikaatio, tietokannat ja tietoturva esiintyvät useasti testien aiheina.  
+Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikatilanteesta.
 
 ## Palvelinpään integraatiotestit
 
