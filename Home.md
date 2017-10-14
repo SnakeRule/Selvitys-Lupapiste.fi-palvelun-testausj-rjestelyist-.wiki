@@ -101,6 +101,21 @@ Testin aluksi rakennetaa satunnainen sähköpostiosoite jota käytetään rekist
 
 Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktivointisähköpostin osoitteeseen siirtymistä. Seuraavaksi rekisteröidään toinen käyttäjä joka vaihtaa kieleksensä ruotsin ja tarkistetaan että aktivointisähköposti johtaa ruotsinkieliselle sivulle.  
 
-## Mitä parantaisin lupapisteen testausjärjestelyissä
+## Hyvää ja huonoa lupapisteen testausjärjestelyissä
 
-Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan. Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan
+Hyvää lupapisteen testausjärjestelyissä on tiedostorakenteiden selkeys. Tiedostorakenne on seuraavanlainen
+
+Hakmisto          | Selitys
+--------------    |----------
+dev-resources     | Kehitys- ja testausaikaiset aputiedostot
+test              | Palvelinpään yksikkötestit
+itest             | Palvelinpään integraatiotestit
+stest             | Palvelinpään systeemitestit
+test-utils        | Palvelinpään testien jaettu koodi
+robot             | Selainpään end-to-end-testi
+
+Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan.  
+
+Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan.  
+
+Robot framework -testauksien dokumentaatio on huomattavasti parempaa ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella.
