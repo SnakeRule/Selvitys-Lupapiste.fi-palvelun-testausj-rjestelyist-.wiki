@@ -1,5 +1,11 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
+## Dokumentaatio
+
+Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/docs.
+
+Lupapiste.fi sivuston github dokumentaatio vaikuttaa lupaavalta, mutta on testauksen osalta on valitettavan vajavainen. developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi ainoa testausdokumentti on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota. 
+
 ## Testausympäristöt
 
 Lupapiste.fi github -dokumentaatiossa määritetään että testauksen toimivuuden kannalta palvelimen on oltava käynnissä oletusportissä 8000 ja siitä on oltava yhteys MML:n rajapintoihin. Selaintestit suoritetaan palvelinta vasten joka toimii osoitteessa http://localhost:8000/
@@ -47,8 +53,14 @@ https://github.com/lupapiste/lupapiste/tree/develop/itest
 
 Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat. Myös integraatiotestit on toteutettu clojure ohjelmointikielellä.
 
-Esimerkkinä mongo_tiest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
+Esimerkkinä mongo_itest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
 
+
+## Palvelinpään systeemitestit
+
+systeemtestit löytyvät lupapisteen github sivustolta kansiosta stest osoitteesta https://github.com/lupapiste/lupapiste/tree/develop/stest
+
+Systeemitestit on tässä gitissä hieman hämärä käsite. Wiki kuvailee systeemitestien käyttävän myös muita ulkoisia integraatioita. Testit myös vaikuttavat hyvin paljon intergraatiotesteiltä. Paremmalla koodin ymmärtämisellä todennäköisesti selviäisi että tässä testataan laajempia järjestelmäkokonaisuuksia kuin normaaleissa integraatiotesteissä.
 
 
 * test	Palvelinpään yksikkötestit
