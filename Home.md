@@ -2,7 +2,7 @@
 
 ## Automatisoidut selaintestit
 
-Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä.
+Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä. Robot Frameworkin tehtävänä on automatisoida käyttäjän syötteet selaimessa
 
 Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/robot
 
@@ -18,7 +18,7 @@ Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löy
 
 ## Palvelinpään yksikkötestit
 
-Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Testit löytyvät test -kansiosta osoitteesta https://github.com/lupapiste/lupapiste/tree/develop/test. 
+Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
 
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
