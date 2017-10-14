@@ -2,7 +2,7 @@
 
 ## Johdanto
 
-Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. 
+Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. En ole aiemmin perehtynyt kyseisen sivun lähdekoodiin enkä suuremman sivuston testausjärjestelyihin tällä tavalla.
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
@@ -18,9 +18,9 @@ Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupap
 
 Lupapiste.fi sivuston github dokumentaatio vaikuttaa lupaavalta, mutta on testauksen osalta on valitettavan vajavainen.  
 
-developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä tarvittavien testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi **ainoa** testaukseen liittyvä dokumentaatio on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota.  
+developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä tarvittavien testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi **ainoa** testaukseen liittyvä dokumentaatio on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota. Tämä on erittäin harmillista oman testausjärjestelyjen katselmoinnin puolesta.  
 
-Myös vikatietokantaa ei ole mainittu missään dokumentaatiossa. On hyvin todennäköistä että vikatietokantana on käytetty Jira -palvelua, sillä eräältä trello boardilta löytyi mainintoja Lupapiste -Jirasta. Kyseinen trello board löytyy tästä osoitteesta https://trello.com/b/JuhdDMcX/n4s-visu.  
+Myös vikatietokantaa ei ole mainittu missään dokumentaatiossa. On hyvin todennäköistä että vikatietokantana on käytetty Jira -palvelua, sillä eräältä trello boardilta löytyi mainintoja Lupapiste -Jirasta. Kyseinen trello board löytyy tästä osoitteesta https://trello.com/b/JuhdDMcX/n4s-visu. Tästä en voi kuitenkaan olla millään tavalla varma. Suomalaisessa sovelluskehityksessä on kuitenkin erittäin yleistä käyttää Jiraa vikatietokantana.
 
 Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista siihen kuuluvista osista. Lähdekoodi on kuitenkin täysin avoin, jolloin olettaisi että myös dokumentaatiota olisi enemmän saatavilla avoimesti. Oletettavasti kuitenkin sama ympäristö olisi kenen tahansa mahdollista pystyttää käyttäen tätä avointa lähdekoodia.  
 
