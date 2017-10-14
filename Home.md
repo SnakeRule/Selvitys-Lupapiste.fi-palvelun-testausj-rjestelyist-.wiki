@@ -18,7 +18,8 @@ Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löy
 
 ## Palvelinpään yksikkötestit
 
-Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Kieli ei ole minulle ennaltaa tuttu. Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Esimerkiksi useampi testi käsittelee erilaisten api -rajapintojen toimivuutta.  
+Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Kieli ei ole minulle ennaltaan tuttu. Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Arviolta testejä on noin  Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Useampi testi käsittelee erilaisten api -rajapintojen toimivuutta. Myös autentikaatio, tietokannat ja tietoturva esiintyvät useasti testien aiheina.  
+Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikatilanteesta. Koodi vaikuttaa siis olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta
 
 Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
 
