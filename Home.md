@@ -4,9 +4,9 @@ Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestau
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
-https://www.lupapiste.fi/ on omien kokemuksieni pohjalta testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
+https://www.lupapiste.fi/ on ainakin päältäpäin katsottuna testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
 
-Epäselväksi yleissilmäykseltä jää backend ja security testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin?  
+Epäselväksi yleissilmäykseltä jää backend testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin? Suurin osa testitapauksista keskittyy kuitenkin sellaisiin asioihin joita loppukäyttäjä ei tule ikinä näkemään järjestelmän tekevän. 
 
 Lähdekoodin katselmointi auttaa näiden kysymysten kanssa. Yksi ihminen ei kuitenkaan voi hetkessä tarkistaa kokonaista testaussuunnitelmaa, mutta paremman yleiskuvan saaminen auttaa jo huomattavasti.
 
@@ -147,6 +147,8 @@ Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös 
 Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan.  
 
 Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan.  
+
+Security testing, performance testing, yms. testitapaukset ei ole millään lailla kategorioitu. Jos tahdot löytää testitapauksia jotka liittyvät tietoturvaan tulee sinun käydä läpi kaikki testitapaukset. Olisi hyvä jos testitapaukset olisi vielä tältä tasolta myös jaoteltu erillisiin kansioihin selkeyden lisäämiseksi.
 
 Robot framework -testauksien dokumentaatio on huomattavasti parempaa ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella.  
 
