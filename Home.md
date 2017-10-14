@@ -1,5 +1,13 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
+## Onko lupapiste.fi sivusto testattu hyvin?
+
+https://www.lupapiste.fi/ on omien kokemuksieni mielestä testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
+
+Epäselväksi yleissilmäykseltä jää backend ja security testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin?  
+
+Lähdekoodin katselmointi auttaa näiden kysymysten kanssa. Yksi ihminen ei kuitenkaan voi hetkessä tarkistaa kokonaista testaussuunnitelmaa, mutta paremman yleiskuvan saaminen auttaa jo huomattavasti.
+
 ## Dokumentaatio
 
 Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/docs.
