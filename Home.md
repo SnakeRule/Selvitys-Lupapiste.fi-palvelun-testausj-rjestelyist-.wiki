@@ -23,7 +23,7 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla
 * _lein midje_ ajaa yksikkötestit
 * _lein integration_ Ajaa integraatiotestit
 * _lein stest_ Ajaa systeemitestit
-* _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet. Tätä käytetään ilmeisesti hyväksynnässä
+* _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet.
 
 ### Frontend testit
 * _local.sh / local.bat_ ajaa Robot Frameworkilla paikalliset testit
@@ -68,6 +68,11 @@ systeemtestit löytyvät lupapisteen github sivustolta kansiosta stest osoittees
 
 Systeemitestit on tässä gitissä hieman hämärä käsite. Wiki kuvailee systeemitestien käyttävän myös muita ulkoisia integraatioita. Testit myös vaikuttavat hyvin paljon intergraatiotesteiltä. Paremmalla koodin ymmärtämisellä todennäköisesti selviäisi että tässä testataan laajempia järjestelmäkokonaisuuksia kuin normaaleissa integraatiotesteissä.
 
+## Hyväksyntätestit
+
+Lupapisteen githubissa ei ole hyväksyntätestejä. Luulen että dokumentaatiosta löytyy vastaus sille miksi niitä ei löydy. Palataan developerguide.md -dokumenttiin.
+* _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet.  
+Vaikuttaisi siltä, että kaikkien testien ajaminen on tässä tapauksessa hyväksyntätesti. Tämä tietenkin tarkoittaisi todennäköisesti sitä että kaikkien testien tulisi mennä läpi ennen hyväksyntää. Dokumentaatio ei valitettavasti tätä kommentoi millään tavalla
 
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
