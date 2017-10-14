@@ -12,6 +12,8 @@ Epäselväksi yleissilmäykseltä jää backend testauksen laatu. Onko sivustoss
 
 Lähdekoodin katselmointi auttaa näiden kysymysten kanssa. Yksi ihminen ei kuitenkaan voi hetkessä tarkistaa kokonaista testaussuunnitelmaa, mutta paremman yleiskuvan saaminen auttaa jo huomattavasti.
 
+Ensivaikutelmalta lähdekoodi github -sivustolla vaikuttaa siistiltä. Vaikuttaisi siltä että projektia ylläpidetään aktiivisesti, sillä lähdekoodi on päivitetty viimeksi kuukausi sitten (raportti kirjoitettu 14.10.2017).
+
 ## Dokumentaatio
 
 Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/docs.
