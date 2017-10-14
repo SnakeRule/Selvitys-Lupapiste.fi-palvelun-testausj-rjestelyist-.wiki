@@ -1,12 +1,14 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
-Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty.
+## Johdanto
+
+Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. 
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
 https://www.lupapiste.fi/ on ainakin päältäpäin katsottuna testattu loistavasti. Sivusto ei tunnu hyväksyvän tekstikenttiin vääränlaisia merkkejä, näppäimet tekevät mitä niiden pitääkin ja sivusto on aina responsiivinen ja viimeistellyn oloinen.  
 
-Epäselväksi yleissilmäykseltä jää backend testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin? Suurin osa testitapauksista keskittyy kuitenkin sellaisiin asioihin joita loppukäyttäjä ei tule ikinä näkemään järjestelmän tekevän. 
+Epäselväksi yleissilmäykseltä jää backend testauksen laatu. Onko sivustossa riittäviä merkkijonotarkastuksia hyökkäysten estämiseksi? Onko api-rajapintojen toimivuus testattu riittävän hyvin? Suurin osa testitapauksista todellisuudessa keskittyy kuitenkin sellaisiin asioihin joita loppukäyttäjä ei tule ikinä näkemään järjestelmän tekevän. 
 
 Lähdekoodin katselmointi auttaa näiden kysymysten kanssa. Yksi ihminen ei kuitenkaan voi hetkessä tarkistaa kokonaista testaussuunnitelmaa, mutta paremman yleiskuvan saaminen auttaa jo huomattavasti.
 
@@ -158,3 +160,9 @@ Performance ja scalability testing puuttuu kokonaan. Olisi hienoa nähdä testit
 Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia.
 
 Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin täysin riittämätön.
+
+## Yhteenveto
+
+Ensivaikutelma lupapiste.fi sivustosta oli erittäin positiivinen. Kuitenkin lähdekoodiin syventyessäni havaitsin paljon asioita jotka olivat omasta mielestäni puutteellisia varsinkin projektin kokoon nähden. Eniten itseäni häiritsi dokumentaation puute.  
+
+Jos nyt kloonaisin lupapisteen repositorion ja yrittäisin pystyttää ympäristön omalla palvelimelleni, luulen että jonkin ajan tuskailun jälkeen se voisi onnistua. Testauksessa jäisin kuitenkin osittain omilleni. Testitapaukset ovat osittain valmiina, mutta mielestäni niitäkin voisi olla joillakin osa-alueilla lisää. Joutuisin itse päättämään vikatietokantani ja hyväksyntätestit.
