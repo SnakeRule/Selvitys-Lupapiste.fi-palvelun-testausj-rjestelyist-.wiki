@@ -79,16 +79,18 @@ Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikat
 Integraatiotestauksen testit löytyvät github repositorion itest -kansiosta osoitteessa
 https://github.com/lupapiste/lupapiste/tree/develop/itest
 
-Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat. Myös integraatiotestit on toteutettu clojure ohjelmointikielellä.
+Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat. Myös integraatiotestit on toteutettu clojure ohjelmointikielellä. Testejä löytyy suuri määrä ja liittyvät jollakin tavalla erinäisiin rajapintoihin/tietokantoihin yhdistämiseen. Testit vaikuttavat asiallisilta
 
-Esimerkkinä mongo_itest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
+Esimerkkinä mongo_itest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto. Testi palauttaa tuloksesta riippuen viestin testin lopputuloksesta.
 
 
 ## Palvelinpään systeemitestit
 
 systeemtestit löytyvät lupapisteen github sivustolta kansiosta stest osoitteesta https://github.com/lupapiste/lupapiste/tree/develop/stest
 
-Systeemitestit on tässä gitissä hieman hämärä käsite. Wiki kuvailee systeemitestien käyttävän myös muita ulkoisia integraatioita. Testit myös vaikuttavat hyvin paljon intergraatiotesteiltä. Paremmalla koodin ymmärtämisellä todennäköisesti selviäisi että tässä testataan laajempia järjestelmäkokonaisuuksia kuin normaaleissa integraatiotesteissä.
+Systeemitestit on tässä gitissä hieman hämärä käsite. Wiki kuvailee systeemitestien käyttävän myös muita ulkoisia integraatioita. Testit myös vaikuttavat hyvin paljon intergraatiotesteiltä. Paremmalla koodin ymmärtämisellä todennäköisesti selviäisi että tässä testataan laajempia järjestelmäkokonaisuuksia kuin normaaleissa integraatiotesteissä.  
+
+Systeemitestejä on yhteensä myös vain kolme kappaletta eivätkä ne ole kovin pitkiä. Kunnolliset selitteet dokumentaatiossa auttaisivat huomattavasti ymmärtämään miksi testejä on näin vähän. 
 
 ## Hyväksyntätestit
 
@@ -125,7 +127,7 @@ Nyt kun yleinen katselmointi lupapisteen testausjärjestelyihin on luotu, olisi 
 
 Hyvää lupapisteen testausjärjestelyissä on tiedostorakenteiden selkeys. Tiedostorakenne on seuraavanlainen:
 
-Hakmisto          | Selitys
+Hakemisto          | Selitys
 --------------    |----------
 dev-resources     | Kehitys- ja testausaikaiset aputiedostot
 test              | Palvelinpään yksikkötestit
