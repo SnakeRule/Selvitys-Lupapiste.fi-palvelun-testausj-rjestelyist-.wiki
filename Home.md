@@ -8,7 +8,7 @@ Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoi
 
 **robot/common** kansiosta löytyvät setup -ja teardown tiedostot, jotka määrittelevät mitä ennen testin alkua tehdään sekä mitä testin lopussa tehdään. Tosin havaitsin että useassa testissä Suite Teardowniksi oli määritelty common_resource.robot -resurssitiedoston Logout -avainsana.
 
-Varsinaiset testit löytyvät **robot/tests** kansiosta. Testit ovat jaettu aihealueittain kansioihin jotka sisältävät testitde
+Varsinaiset testit löytyvät **robot/tests** kansiosta. Testit ovat jaettu aihealueittain kansioihin jotka sisältävät testitedostot. Testejä yhteensä löytyy arvioilta noin 200 kappaletta.
 
 Testit hyödyntävät resource -tiedostoja joihin on ennakkomääritelty muuttujia sekä avainsanoja testejä varten. Resource tiedoston avulla näitä muuttujia ja avainsanoja ei tarvitse jokeisessa testissä määritellä uudelleen. Resource tiedostot löytyvät testitiedostossa määritellyistä tiedostopoluista.  
 Otetaan esimerkiksi testi **02_register/01_register.robot**. Testi hyödyntää kahta resource tiedostoa. Ensimmäinen resource tiedosto on **common_resource.robot**. Tämä on yleinen resurssitiedosto, jota kaikki testit hyödyntävät.
@@ -18,7 +18,9 @@ Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löy
 
 ## Palvelinpään yksikkötestit
 
-Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
+Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Kieli ei ole minulle ennaltaa tuttu. Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Esimerkiksi useampi testi käsittelee erilaisten api -rajapintojen toimivuutta.  
+
+Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
 
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
