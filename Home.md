@@ -18,19 +18,19 @@ Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löy
 
 ## Palvelinpään yksikkötestit
 
+Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
+
 Lupapisteen yksittötestaukset on rakennettu käyttäen Clojure ohjelmointikieltä sekä tämän test -kirjastoa. Kieli ei ole minulle ennaltaan tuttu. Yksittötestejä sivustolle löytyy suuri määrä ja testin aiheet ovat vaihtelevia. Arviolta testejä on noin  Kaikki testit käsittelevät kuitenkin tapahtumia jotka eivät suoraan ole loppukäyttäjälle näkyvillä. Useampi testi käsittelee erilaisten api -rajapintojen toimivuutta. Myös autentikaatio, tietokannat ja tietoturva esiintyvät useasti testien aiheina.  
 Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikatilanteesta. Koodi vaikuttaa siis olio-ohjelmoinnin tyyppiseltä try/catch -toteutukselta
 
-Testit löytyvät lupapalvelun github repositorion test -kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/test. 
-
 ## Palvelinpään integraatiotestit
+
+Integraatiotestauksen testit löytyvät github repositorion itest -kansiosta osoitteessa
+https://github.com/lupapiste/lupapiste/tree/develop/itest
 
 Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat.  
 
 Esimerkkinä mongo_tiest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
-
-Integraatiotestauksen testit löytyvät github repositorion itest -kansiosta osoitteessa
-https://github.com/lupapiste/lupapiste/tree/develop/itest
 
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
