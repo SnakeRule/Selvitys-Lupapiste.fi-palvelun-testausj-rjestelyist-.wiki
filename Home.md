@@ -57,7 +57,7 @@ Dokumentaatio ei kerro kuinka usein testit ajetaan, mutta oletan että testausau
 
 ## Automatisoidut selaintestit
 
-Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä. Robot Frameworkin tehtävänä on automatisoida käyttäjän syötteet selaimessa
+Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Selenium 2 -kirjasto mahdollistaa robot frameworkin verkkosivutestauksen. Sen avulla voidaan simuloida käyttäjän tekemiä syötteitä, kuten esimerkiksi tekstin kirjoittamista syöttökenttään ja napin painallista. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä. Robot Frameworkin tehtävänä on automatisoida testit, jotka testaaaj joutuisi muuten itse sivustolla käymään läpi useamman kerran kehityksen aikana.
 
 Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/robot
 
