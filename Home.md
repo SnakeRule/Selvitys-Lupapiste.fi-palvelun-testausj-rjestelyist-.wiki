@@ -29,6 +29,10 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla
 * _local.sh / local.bat_ ajaa Robot Frameworkilla paikalliset testit
 * _local-integration.sh / local-integration.bat_ ajaa frontent integraatiotestejä, joissa käytetään ulkoisia palveluita
 
+### tarkemmin lein automaatiotyökalusta
+
+Lein automaatiotyökalua käytetään lupapiste palvelun testien suorittamiseen. Jokaiselle testiryhmälle on määritetty oma nimiavaruus, esim midje ja integration. lein midje komento etsii projektin kaikki midje nimiavaruuteen kuuluvat testit ja suorittaa ne automaattisesti. Lein konfiguroidaan project.clj tiedostolla joka sijoitetaan projektin root -kansioon. project.clj tiedostosto löytyy lupapisteessä osoitteesta https://github.com/lupapiste/lupapiste/blob/develop/project.clj. Tiedostosta löytyy määrittelyt eri testinimiavaruuksille.
+
 ## Automatisoidut selaintestit
 
 Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä. Robot Frameworkin tehtävänä on automatisoida käyttäjän syötteet selaimessa
@@ -77,4 +81,20 @@ Vaikuttaisi siltä, että kaikkien testien ajaminen on tässä tapauksessa hyvä
 
 ## Tarkempi syventyminen robot testeihin
 
-Syvennytään joihinkin robot testeihin paremmin, jotta saadaan parempi ymmärrys tapahtuvista testeistä
+Syvennytään joihinkin robot testeihin paremmin, jotta saadaan parempi ymmärrys tapahtuvista testeistä.
+
+### tests/01_init/01_open_browser.robot
+
+Kyseessä on yksinkertainen valmisteleva testi, jossa avataan selain kirjautumissivulle ja tarkastataan että sivu on suomeksi.
+
+### tests/02_register/01_register.robot
+
+Testin aluksi rakennetaa satunnainen sähköpostiosoite jota käytetään rekisteröinnissä. Tämän jälkeen siirrytään rekisteröintisivulle ja syötetään kenttiin dataa. Rekisteröinnin muuttujina toimivat tässä tapauksessa 
+* Rambokuja 7  
+* 33800  
+* sipoo  
+* +358554433221  
+* ${email}, eli aiemmin luotu satunnainen sähköpostiosoite
+* vetuma69
+
+Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktivointisähköpostin osoitteeseen siirtymistä. Seuraavaksi rekisteröidään toinen käyttäjä joka vaihtaa kieleksensä ruotsin ja tarkistetaan että aktivointisähköposti johtaa ruotsinkieliselle sivulle.
