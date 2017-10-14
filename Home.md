@@ -10,8 +10,8 @@ Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoi
 
 Varsinaiset testit löytyvät **robot/tests** kansiosta. Testit ovat jaettu aihealueittain kansioihin jotka sisältävät testitde
 
-Testit hyödyntävät resource -tiedostoja joihin on ennakkomääritelty muuttujia sekä avainsanoja testejä varten. Resource tiedoston avulla näitä muuttujia ja avainsanoja ei tarvitse jokeisessa testissä määritellä uudelleen. Resource tiedostot löytyvät testitiedostossa määritellyistä tiedostopoluista. 
-Otetaan esimerkiksi testi **02_register/01_register.robot**. Testi hyödyntää kahta resource tiedostoa. Ensimmäinen resource tiedosto on **common_resource.robot**. Tämä on yleinen resurssitiedostoi, jota kaikki testit hyödyntävät.
+Testit hyödyntävät resource -tiedostoja joihin on ennakkomääritelty muuttujia sekä avainsanoja testejä varten. Resource tiedoston avulla näitä muuttujia ja avainsanoja ei tarvitse jokeisessa testissä määritellä uudelleen. Resource tiedostot löytyvät testitiedostossa määritellyistä tiedostopoluista.  
+Otetaan esimerkiksi testi **02_register/01_register.robot**. Testi hyödyntää kahta resource tiedostoa. Ensimmäinen resource tiedosto on **common_resource.robot**. Tämä on yleinen resurssitiedosto, jota kaikki testit hyödyntävät.
 Toinen tiedosto on **ident_helpers.robot**. Tämä on resurssitiedosto jota käytetään vain tietyissä testeissä jotka liittyvät autentikointiin. 
 
 Mielestäni sivuston Robot -framework testit ovat hyvin nimetty ja helposti löydettävissä. Ottaisin tästä projektista mahdollisesti mallia jos tekisin suurta määrää testejä robot frameworkilla.
