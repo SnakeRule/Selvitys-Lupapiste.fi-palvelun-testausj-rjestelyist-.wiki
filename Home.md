@@ -142,4 +142,6 @@ Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi os
 
 Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan.  
 
-Robot framework -testauksien dokumentaatio on huomattavasti parempaa ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella.
+Robot framework -testauksien dokumentaatio on huomattavasti parempaa ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella.  
+
+Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin täysin riittämätön.
