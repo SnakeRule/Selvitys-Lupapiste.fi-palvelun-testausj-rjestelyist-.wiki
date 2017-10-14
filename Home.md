@@ -4,7 +4,7 @@
 
 Dokumentaatio on löydettävissä osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/docs.
 
-Lupapiste.fi sivuston github dokumentaatio vaikuttaa lupaavalta, mutta on testauksen osalta on valitettavan vajavainen. developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi ainoa testausdokumentti on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota. 
+Lupapiste.fi sivuston github dokumentaatio vaikuttaa lupaavalta, mutta on testauksen osalta on valitettavan vajavainen.   developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat työkalut sekä testien ajamiseen käytettäviä komentoja. Tämän dokumentin lisäksi ainoa testausdokumentti on selaimessa ajettaville robot framework -testeille browser-testing.md. Backend testauksille (Yksikkö, integraatio, hyväksyntä yms.) ei ole lainkaan dokumentaatiota. 
 
 ## Testausympäristöt
 
