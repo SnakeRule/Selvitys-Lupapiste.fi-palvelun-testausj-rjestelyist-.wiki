@@ -72,6 +72,7 @@ Systeemitestit on tässä gitissä hieman hämärä käsite. Wiki kuvailee syste
 
 Lupapisteen githubissa ei ole hyväksyntätestejä. Luulen että dokumentaatiosta löytyy vastaus sille miksi niitä ei löydy. Palataan developerguide.md -dokumenttiin.
 * _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet.  
+ 
 Vaikuttaisi siltä, että kaikkien testien ajaminen on tässä tapauksessa hyväksyntätesti. Tämä tietenkin tarkoittaisi todennäköisesti sitä että kaikkien testien tulisi mennä läpi ennen hyväksyntää. Dokumentaatio ei valitettavasti tätä kommentoi millään tavalla
 
 * test	Palvelinpään yksikkötestit
