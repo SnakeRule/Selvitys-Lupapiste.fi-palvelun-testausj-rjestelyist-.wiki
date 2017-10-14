@@ -4,9 +4,9 @@
 
 Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissa käytetään Selemium 2 -kirjastoa.
 
-Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoitteesta https://github.com/lupapiste/lupapiste/tree/develop/robot
+Suoritettavat testit löytyvät lupapisteen github sivuston robot kansiosta osoitteessa https://github.com/lupapiste/lupapiste/tree/develop/robot
 
-**robot/common** kansiosta löytyvät setup -ja teardown tiedostot, jotka määrittelevät mitä ennen testin alkua tehdään sekä mitä testin lopussa tehdään.
+**robot/common** kansiosta löytyvät setup -ja teardown tiedostot, jotka määrittelevät mitä ennen testin alkua tehdään sekä mitä testin lopussa tehdään. Tosin havaitsin että useassa testissä Suite Teardowniksi oli määritelty common_resource.robot -resurssitiedoston Logout -avainsana.
 
 Varsinaiset testit löytyvät **robot/tests** kansiosta. Testit ovat jaettu aihealueittain kansioihin jotka sisältävät testitde
 
