@@ -4,7 +4,7 @@
 
 Lupapiste.fi github -dokumentaatiossa määritetään että testauksen toimivuuden kannalta palvelimen on oltava käynnissä oletusportissä 8000 ja siitä on oltava yhteys MML:n rajapintoihin. Selaintestit suoritetaan palvelinta vasten joka toimii osoitteessa http://localhost:8000/
 
-Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä komennoilla
+Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä lein -komennoilla. Lein on työkalu jolla voidaan automatisoida clojure projekteja. Esimerkiksi koko lupapiste palvelu voidaan käynnistää yksinkertaisella _lein run_ komennolla. Näitä komentoja voidaan käyttää siis myös testauksen automatisointiin
 
 ### Backend testit
 * _lein nitpicker_ lähdekooditiedostojen laittomien merkkien tarkastus
@@ -14,6 +14,8 @@ Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä komennoilla
 * _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet. Tätä käytetään ilmeisesti hyväksynnässä
 
 ### Frontend testit
+* _local.sh / local.bat_ ajaa Robot Frameworkilla paikalliset testit
+* _local-integration.sh / local-integration.bat_ ajaa frontent integraatiotestejä, joissa käytetään ulkoisia palveluita
 
 ## Automatisoidut selaintestit
 
