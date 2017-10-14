@@ -28,7 +28,7 @@ Testikoodit oman tutkimukseni perusteella palauttavat vikaviestin riippuen vikat
 Integraatiotestauksen testit löytyvät github repositorion itest -kansiosta osoitteessa
 https://github.com/lupapiste/lupapiste/tree/develop/itest
 
-Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat.  
+Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat. Myös integraatiotestit on toteutettu clojure ohjelmointikielellä.
 
 Esimerkkinä mongo_tiest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
 
