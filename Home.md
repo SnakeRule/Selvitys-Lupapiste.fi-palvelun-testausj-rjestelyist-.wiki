@@ -119,6 +119,8 @@ Kyseessä on yksinkertainen valmisteleva testi, jossa avataan selain kirjautumis
 
 ### tests/02_register/01_register.robot
 
+Testin tarkoituksena on luoda palveluun uusi käyttäjä samalla testaten mahdollisia virhetilanteita.  
+
 Testin aluksi rakennetaa satunnainen sähköpostiosoite jota käytetään rekisteröinnissä. Tämän jälkeen siirrytään rekisteröintisivulle ja syötetään kenttiin dataa. Rekisteröinnin muuttujina toimivat tässä tapauksessa 
 * Rambokuja 7  
 * 33800  
@@ -128,6 +130,13 @@ Testin aluksi rakennetaa satunnainen sähköpostiosoite jota käytetään rekist
 * vetuma69
 
 Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktivointisähköpostin osoitteeseen siirtymistä. Seuraavaksi rekisteröidään toinen käyttäjä joka vaihtaa kieleksensä ruotsin ja tarkistetaan että aktivointisähköposti johtaa ruotsinkieliselle sivulle.  
+
+### tests/10_authority_admin/01_create_users.robot
+
+Kyseisessä testissä testataan adminin kykyä luoda uusia käyttäjiä.
+
+Aluksi admin kirjautuu sisään palveluun ja menee admin sivulle. Tämän jälkeen admin luo kaksi uutta käyttäjää. Ensimmäisen käyttäjän nimi on Heikki  Virtanen ja hänellä on lukuoikeus tietoihin. Toisen käyttäjän nimi on Hessu Kesa ja hänellä on tietoihin muutosoikeus.  
+Seuraavassa askeleessa admin poistaa Heikki käyttäjän ja tarkistaa että Heikki on poistettu. Tämän jälkeen Hessu käyttäjä aktivoi tunnuksensa sähköpostistaan ja kirjautuu sisään. Teardown tapahtumassa kirjaudutaan ulos.
 
 ## Hyvää ja huonoa lupapisteen testausjärjestelyissä
 
