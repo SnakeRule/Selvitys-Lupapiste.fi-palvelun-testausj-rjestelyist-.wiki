@@ -20,7 +20,9 @@ developerguide.md -dokumentissa kuvaillaan ympäristön pystytykseen vaadittavat
 
 Myös vikatietokantaa ei ole mainittu missään dokumentaatiossa. On hyvin todennäköistä että vikatietokantana on käytetty Jira -palvelua, sillä eräältä trello boardilta löytyi mainintoja Lupapiste -Jirasta. Kyseinen trello board löytyy tästä osoitteesta https://trello.com/b/JuhdDMcX/n4s-visu.  
 
-Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista siihen kuuluvista osista.
+Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista siihen kuuluvista osista. Lähdekoodi on kuitenkin täysin avoin, jolloin olettaisi että myös dokumentaatiota olisi enemmän saatavilla avoimesti. Oletettavasti kuitenkin sama ympäristö olisi kenen tahansa mahdollista pystyttää käyttäen tätä avointa lähdekoodia.  
+
+Testauksen järjestely on kuitenkin asia joka ei varsinaisesti liity lähdekoodiin. Testitapaukset löytyvät lähdekoodista, mutta miten testejä ajetaan, milloin ja minne viat dokumentoidaan ovat asioita jotka dokumentoidaan erikseen ja ovat kehittäjän päätettävissä lähdekoodin ulkopuolella.
 
 ## Testausympäristöt
 
