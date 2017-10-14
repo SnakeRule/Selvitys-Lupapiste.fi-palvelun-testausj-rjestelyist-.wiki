@@ -103,7 +103,7 @@ Rekisteröinnin jälkeen tarkistetaan että kirjautuminen ei onnistu ennen aktiv
 
 ## Hyvää ja huonoa lupapisteen testausjärjestelyissä
 
-Hyvää lupapisteen testausjärjestelyissä on tiedostorakenteiden selkeys. Tiedostorakenne on seuraavanlainen
+Hyvää lupapisteen testausjärjestelyissä on tiedostorakenteiden selkeys. Tiedostorakenne on seuraavanlainen:
 
 Hakmisto          | Selitys
 --------------    |----------
@@ -113,6 +113,8 @@ itest             | Palvelinpään integraatiotestit
 stest             | Palvelinpään systeemitestit
 test-utils        | Palvelinpään testien jaettu koodi
 robot             | Selainpään end-to-end-testi
+
+Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta
 
 Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan.  
 
