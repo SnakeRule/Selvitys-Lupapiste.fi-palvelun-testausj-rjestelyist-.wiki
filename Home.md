@@ -2,7 +2,7 @@
 
 ## Johdanto
 
-Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. En ole aiemmin perehtynyt kyseisen sivun lähdekoodiin enkä suuremman sivuston testausjärjestelyihin tällä tavalla.
+Tämän raportin on kirjoittanut Jere-Joonas Valtanen TTOS0900-Jarjestelmatestaus kurssille. Raportin tarkoituksena on tutkia lupapiste.fi sivuston lähdekoodia ja havainnoida millaisia testausjärjestelyitä (testausmenetelmät, työvälineet) sivuston kehityksessä on käytetty. Lupapiste on rakennetun ympäristön sähköinen asiointipalvelu. En ole aiemmin perehtynyt kyseisen sivun lähdekoodiin enkä suuremman sivuston testausjärjestelyihin tällä tavalla. Aikaisemmassa harjoitustehtävässä olen suunnitellut omia robot framework -testejä kyseiselle sivulla ja silloin sivu toimi moitteettomasti. On mielenkiintoista nähdä millaisia erilaisia testejä koko sivuston kokonaisuus vaatii
 
 ## Miltä lupapiste.fi sivusto vaikuttaa testauksensa puolesta?
 
@@ -26,7 +26,7 @@ Myös vikatietokantaa ei ole mainittu missään dokumentaatiossa. On hyvin toden
 
 Vaisu dokumentaatio vaikeuttaa kokonaiskuvan saamista testauksesta ja kaikista siihen kuuluvista osista. Lähdekoodi on kuitenkin täysin avoin, jolloin olettaisi että myös dokumentaatiota olisi enemmän saatavilla avoimesti. Oletettavasti kuitenkin sama ympäristö olisi kenen tahansa mahdollista pystyttää käyttäen tätä avointa lähdekoodia.  
 
-Testauksen järjestely on kuitenkin asia joka ei varsinaisesti liity lähdekoodiin. Testitapaukset löytyvät lähdekoodista, mutta miten testejä ajetaan, milloin ja minne viat dokumentoidaan ovat asioita jotka dokumentoidaan erikseen ja ovat kehittäjän päätettävissä lähdekoodin ulkopuolella.
+Kaikki testauksen järjestelyyn kuuluvat asiat eivät kuitenkaan välttämättä liity lähdekoodiin. Testitapaukset löytyvät lähdekoodista, mutta miten testejä ajetaan, milloin ja minne viat dokumentoidaan ovat asioita jotka dokumentoidaan erikseen ja ovat kehittäjän päätettävissä lähdekoodin ulkopuolella.
 
 ## Testausympäristöt
 
