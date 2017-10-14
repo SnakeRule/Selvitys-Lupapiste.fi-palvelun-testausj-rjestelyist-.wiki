@@ -74,9 +74,3 @@ Lupapisteen githubissa ei ole hyväksyntätestejä. Luulen että dokumentaatiost
 * _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet.  
  
 Vaikuttaisi siltä, että kaikkien testien ajaminen on tässä tapauksessa hyväksyntätesti. Tämä tietenkin tarkoittaisi todennäköisesti sitä että kaikkien testien tulisi mennä läpi ennen hyväksyntää. Dokumentaatio ei valitettavasti tätä kommentoi millään tavalla
-
-* test	Palvelinpään yksikkötestit
-* itest	Palvelinpään integraatiotestit
-* stest	Palvelinpään systeemitestit
-* test-utils	Palvelinpään testien jaettu koodi
-* robot	Selainpään end-to-end-testi
