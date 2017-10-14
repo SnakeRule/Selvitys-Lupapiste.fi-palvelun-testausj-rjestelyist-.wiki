@@ -1,5 +1,20 @@
 # Lupapiste.fi testausjärjestelyt -selvitys
 
+## Testausympäristöt
+
+Lupapiste.fi github -dokumentaatiossa määritetään että testauksen toimivuuden kannalta palvelimen on oltava käynnissä oletusportissä 8000 ja siitä on oltava yhteys MML:n rajapintoihin. Selaintestit suoritetaan palvelinta vasten joka toimii osoitteessa http://localhost:8000/
+
+Testauskokonaisuuksia on mahdollista suorittaa yksittäisillä komennoilla
+
+### Backend testit
+* _lein nitpicker_ lähdekooditiedostojen laittomien merkkien tarkastus
+* _lein midje_ ajaa yksikkötestit
+* _lein integration_ Ajaa integraatiotestit
+* _lein stest_ Ajaa systeemitestit
+* _lein verify_ Ajaa kaikki edellä mainitut testikokonaisuudet. Tätä käytetään ilmeisesti hyväksynnässä
+
+### Frontend testit
+
 ## Automatisoidut selaintestit
 
 Lupapiste.fi sivustoa testataan selaimen kautta automatisoidusti käyttäen Robot Framework -työkalua. Robot Frameworkissä käytetään Selemium 2 -kirjastoa. Testit keskittyvät siis testaamaan mahdollisia vikakohtia loppukäyttäjälle näkyvästä käyttöliittymästä. Esimerkiksi kirjautuminen ja siihen liittyvät mahdolliset vikatilanteet on hyvä testata Robot Frameworkillä. Robot Frameworkin tehtävänä on automatisoida käyttäjän syötteet selaimessa
@@ -31,6 +46,8 @@ https://github.com/lupapiste/lupapiste/tree/develop/itest
 Integraatiotestien tarkoituksena on tarkistaa rajapinnat järjestelmän komponenttien välillä sekä esim. tietokannat. Myös integraatiotestit on toteutettu clojure ohjelmointikielellä.
 
 Esimerkkinä mongo_tiest.clj testitiedosto, jossa tavoitteena on yhdistää mongodb tietokantaan ja uploadata sinne tiedosto.
+
+
 
 * test	Palvelinpään yksikkötestit
 * itest	Palvelinpään integraatiotestit
