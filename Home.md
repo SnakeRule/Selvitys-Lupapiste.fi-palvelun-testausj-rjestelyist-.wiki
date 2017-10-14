@@ -105,7 +105,7 @@ Vaikuttaisi siltä, että kaikkien testien ajaminen on tässä tapauksessa hyvä
 
 ## Tarkempi syventyminen robot testeihin
 
-Syvennytään joihinkin robot testeihin paremmin, jotta saadaan parempi ymmärrys tapahtuvista testeistä.
+Katselmoidaan joitakin robot framework testejä hieman syvällisemmin, jotta saadaan parempi ymmärrys tapahtuvista testeistä.
 
 ### tests/01_init/01_open_browser.robot
 
@@ -140,16 +140,21 @@ stest             | Palvelinpään systeemitestit
 test-utils        | Palvelinpään testien jaettu koodi
 robot             | Selainpään end-to-end-testi
 
-Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj kuvaa selkeästi että kyseessä on api-rajapintaa testaaava integraatiotesti. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta
+Nimet kansioille ovat yksinkertaisia, mutta kuvaavia. Sama tilanne jatkuu myös varsinaisten testitapausten nimeämisessä, esimerkkinä tiedosto api_itest.clj kuvaa selkeästi että kyseessä on api-rajapintaa testaaava integraatiotesti. Useat testitiedostot ovat nimeltään hämäriä, mutta se johtuu osittain myös termistön ja kyseiseen projektiin liittyvän asiantuntemuksen puutteesta.  
+
+Robot framework -testauksien dokumentaatio on toteutettu hienosti ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella. Mielestäni robot framework on parhaiten dokumentoitu osa tämän järjestelmän testauksesta. 
+
 
 ### Huonoa
 
-Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Esimerkiksi vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi hyvinkin tarkoittaa myös sitä että kehityksessä ei ole vioista kirjaa lainkaan.  
+Dokumentaatiota tulisi parantaa. Toimenpiteet ja työkalut jäävät suureksi osaksi hämärän peittoon ainakin julkisesti saatavilla olevan tiedon mukaan. Erittäin vakava puute sivuston testausjärjestelyjen katselmoinnin puolesta on se, että vikatietokantaa ei ole lainkaan ilmoitettu, joka voisi ihan yhtä hyvin tarkoittaa myös sitä että kehityksessä ei ole pidetty vioista kirjaa lainkaan.  
 
-Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan.  
+Testauksien selitykset ovat myös vajavaiset. Mitä kaikkea esimerkiksi systeemitestit pitävät sisällään ja milloin ne tulisi ajaa? Hyväksyntätesteistä ei ollut kunnollista mainintaa koko github -sivulla joka jättää jälleen kerran hämärän peittoon sen että tehdäänkö sivustolle hyväksyntätestiä laisinkaan.  
 
-Security testing, performance testing, yms. testitapaukset ei ole millään lailla kategorioitu. Jos tahdot löytää testitapauksia jotka liittyvät tietoturvaan tulee sinun käydä läpi kaikki testitapaukset. Olisi hyvä jos testitapaukset olisi vielä tältä tasolta myös jaoteltu erillisiin kansioihin selkeyden lisäämiseksi.
+Security testing yms. testitapaukset ei ole millään lailla kategorioitu. Jos tahdot löytää testitapauksia jotka liittyvät tietoturvaan tulee sinun käydä läpi kaikki testitapaukset. Olisi hyvä jos testitapaukset olisi vielä tältä tasolta myös jaoteltu erillisiin kansioihin selkeyden lisäämiseksi.  
 
-Robot framework -testauksien dokumentaatio on huomattavasti parempaa ja selittää koko testausympäristön työkalut, niiden asennuksen sekä käytön. Kenen tahansa on helppo hypätä robot framework testaajan rooliin, tai ainakin ymmärtää testauksen perusteet ja tarkoituksen tämän dokumentaation perusteella.  
+Performance ja scalability testing puuttuu kokonaan. Olisi hienoa nähdä testitapauksia jolla on määritelty kestääkö palvelu vaaditun kuorman ja skaalautuuko se oikein. Uskon vahvasti että tällaisia testejä on tehty, niitä ei vain jostakin syystä ole lähdekoodissa nähtävillä. Olisiko testaus mahdollisesti jollakin tavalla ulkoistettu josta johtuen testejä ei ole lähdekoodissa olemassa?  
+
+Tietoturvaan liittyviä testitapauksia on hieman hankala löytää. Olisi hienoa jos kaikki security testaukseen liittyvät testitapaukset olisivat omassa kansiosssaan. security_test.clj -tiedostossa tarkistetaan ainoastaa salasanan hashin oikeellisuus. Security hakusanalla ei muita testitapauksia löydy, mutta esimerkiksi authority hakusanalla löytyy admin oikeuksien tarkastukseen liittyviä testitapauksia.
 
 Uskon että projektin sisäinen dokumentaatio listaa testaustyökalut ja menetelmät huomattavasti paremmin kuin mitä github -sivusto antaa ymmärtää. Testausjärjestelyjen tutkimiseen ulkopuolisena dokumentaatio on kuitenkin täysin riittämätön.
